@@ -108,7 +108,7 @@ Start chatting with the bot.
 
 ## 📸 Project Demo
 
-![Decode Assistant Screenshot](screenshot.png)
+![Decode Assistant Screenshot](Screenshot.png.png)
 
 ---
 
