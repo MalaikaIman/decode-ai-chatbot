@@ -58,7 +58,7 @@ Decode-AI-Chatbot/
 │
 ├── Chatbot.py
 ├── README.md
-└── screenshot.png.png
+└──Screenshot.png.png
 ```
 
 ---
